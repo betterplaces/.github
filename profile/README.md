@@ -65,7 +65,7 @@ Some data is licensed from partners, so it stays with them.
   TEAM's inputs and outputs stay under their providers' terms, as its
   [data sources](https://github.com/betterplaces/transport-equity-access-model/blob/main/docs/data-sources.md) page sets out.
 - **Deposits.** ALTO's data deposits go on [Zenodo](https://zenodo.org), each with a DOI.
-  Release 6.4 is there now, and later releases and code snapshots will follow.
+  Releases 6.4 and [6.5](https://doi.org/10.5281/zenodo.25375627) are there now, and later releases and code snapshots will follow.
 - **ALTO's charter** sets out our commitments for ALTO on openness, Māori data and the long term.
   It is kept in the ALTO repository, so every change to it is public and dated:
   [CHARTER.md](https://github.com/betterplaces/alto/blob/main/CHARTER.md).
